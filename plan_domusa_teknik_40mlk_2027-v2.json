@@ -1,0 +1,3330 @@
+[
+  {
+    "date": "2027-01-01",
+    "week": 1,
+    "phase": "Base Aeróbica",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Descanso o Módulo A — Fuerza Corta y Core (20 min)",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 20,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "week": 1,
+    "phase": "Base Aeróbica",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje aeróbico suave",
+      "distance_km": 10,
+      "elevation_gain_m": 150,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-03",
+    "week": 1,
+    "phase": "Base Aeróbica",
+    "location": "Armentia – Olarizu",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga base",
+      "distance_km": 14,
+      "elevation_gain_m": 300,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-04",
+    "week": 2,
+    "phase": "Base Aeróbica",
+    "location": "Casa",
+    "planned": {
+      "type": "rest_mobility",
+      "description": "Descanso / movilidad (15 min)",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 15,
+      "target_hr_zone": "N/A",
+      "rpe_min": 2,
+      "rpe_max": 3,
+      "terrain_rule": "Recuperación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-05",
+    "week": 2,
+    "phase": "Base Aeróbica",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-06",
+    "week": 2,
+    "phase": "Base Aeróbica",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 8,
+      "elevation_gain_m": 150,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-07",
+    "week": 2,
+    "phase": "Base Aeróbica",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje aeróbico llano",
+      "distance_km": 9,
+      "elevation_gain_m": 40,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Conversación fluida"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-08",
+    "week": 2,
+    "phase": "Base Aeróbica",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso total",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-09",
+    "week": 2,
+    "phase": "Base Aeróbica",
+    "location": "Gardelegi",
+    "planned": {
+      "type": "medium_run",
+      "description": "Tirada media en monte",
+      "distance_km": 10,
+      "elevation_gain_m": 250,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-10",
+    "week": 2,
+    "phase": "Base Aeróbica",
+    "location": "Olarizu – Armentia",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga base",
+      "distance_km": 16,
+      "elevation_gain_m": 400,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-11",
+    "week": 3,
+    "phase": "Base Aeróbica",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-12",
+    "week": 3,
+    "phase": "Base Aeróbica",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-13",
+    "week": 3,
+    "phase": "Base Aeróbica",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hills_run",
+      "description": "2 vueltas al cerro",
+      "distance_km": 9,
+      "elevation_gain_m": 250,
+      "duration_min": null,
+      "target_hr_zone": "Z3",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Subida Z3; bajada Z1-Z2 técnica"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-14",
+    "week": 3,
+    "phase": "Base Aeróbica",
+    "location": "Salburua (Ataria) + Casa",
+    "planned": {
+      "type": "short_run_strength",
+      "description": "Rodaje llano + Módulo B (Fuerza Específica)",
+      "distance_km": 10,
+      "elevation_gain_m": 50,
+      "duration_min": 40,
+      "target_hr_zone": "Z2",
+      "rpe_min": 7,
+      "rpe_max": 8,
+      "terrain_rule": "Rodaje Z2; fuerza RPE 7-8"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-15",
+    "week": 3,
+    "phase": "Base Aeróbica",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-16",
+    "week": 3,
+    "phase": "Base Aeróbica",
+    "location": "Zabalgana – Zuazo de Vitoria",
+    "planned": {
+      "type": "medium_run",
+      "description": "Rodaje ondulado",
+      "distance_km": 10,
+      "elevation_gain_m": 200,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-17",
+    "week": 3,
+    "phase": "Base Aeróbica",
+    "location": "Olarizu – Castillo",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga base",
+      "distance_km": 18,
+      "elevation_gain_m": 500,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-18",
+    "week": 4,
+    "phase": "Base Aeróbica",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-19",
+    "week": 4,
+    "phase": "Base Aeróbica",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-20",
+    "week": 4,
+    "phase": "Base Aeróbica",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hill_intervals",
+      "description": "Series en cuesta: 6×2 min",
+      "distance_km": 10,
+      "elevation_gain_m": 300,
+      "duration_min": null,
+      "target_hr_zone": "Z4",
+      "rpe_min": 8,
+      "rpe_max": 8,
+      "terrain_rule": "Subida Z3-Z4; bajada Z1-Z2 técnica"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-21",
+    "week": 4,
+    "phase": "Base Aeróbica",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 9,
+      "elevation_gain_m": 80,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Conversación fluida"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-22",
+    "week": 4,
+    "phase": "Base Aeróbica",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-23",
+    "week": 4,
+    "phase": "Base Aeróbica",
+    "location": "Gardelegi",
+    "planned": {
+      "type": "medium_run",
+      "description": "Tirada media en monte",
+      "distance_km": 12,
+      "elevation_gain_m": 300,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-24",
+    "week": 4,
+    "phase": "Base Aeróbica",
+    "location": "Circular Olarizu – Pagogan – Armentia",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga circular",
+      "distance_km": 20,
+      "elevation_gain_m": 650,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Picos breves Z3 en repechos"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-25",
+    "week": 5,
+    "phase": "Base Aeróbica (Descarga)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-26",
+    "week": 5,
+    "phase": "Base Aeróbica (Descarga)",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A suave",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 20,
+      "target_hr_zone": "N/A",
+      "rpe_min": 5,
+      "rpe_max": 6,
+      "terrain_rule": "Sin fatiga acumulada"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-27",
+    "week": 5,
+    "phase": "Base Aeróbica (Descarga)",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 8,
+      "elevation_gain_m": 150,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Recuperación y asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-28",
+    "week": 5,
+    "phase": "Base Aeróbica (Descarga)",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave llano",
+      "distance_km": 8,
+      "elevation_gain_m": 30,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Recuperación y asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-29",
+    "week": 5,
+    "phase": "Base Aeróbica (Descarga)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-30",
+    "week": 5,
+    "phase": "Base Aeróbica (Descarga)",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 8,
+      "elevation_gain_m": 150,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Recuperación y asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-01-31",
+    "week": 5,
+    "phase": "Base Aeróbica (Descarga)",
+    "location": "Armentia – Eskibel (parte baja)",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga descarga",
+      "distance_km": 14,
+      "elevation_gain_m": 350,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-01",
+    "week": 6,
+    "phase": "Fuerza y Desnivel",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "recovery_run",
+      "description": "Rodaje suave de recuperación",
+      "distance_km": 6,
+      "elevation_gain_m": 20,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 3,
+      "terrain_rule": "Muy cómodo"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-02",
+    "week": 6,
+    "phase": "Fuerza y Desnivel",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-03",
+    "week": 6,
+    "phase": "Fuerza y Desnivel",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hills_run",
+      "description": "3 vueltas al cerro",
+      "distance_km": 10,
+      "elevation_gain_m": 400,
+      "duration_min": null,
+      "target_hr_zone": "Z3",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Subida Z3; bajada Z1-Z2 técnica"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-04",
+    "week": 6,
+    "phase": "Fuerza y Desnivel",
+    "location": "Bosque de Armentia + Casa",
+    "planned": {
+      "type": "short_run_strength",
+      "description": "Rodaje + Módulo B (Fuerza Específica)",
+      "distance_km": 10,
+      "elevation_gain_m": 100,
+      "duration_min": 40,
+      "target_hr_zone": "Z2",
+      "rpe_min": 7,
+      "rpe_max": 8,
+      "terrain_rule": "Rodaje Z2; fuerza RPE 7-8"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-05",
+    "week": 6,
+    "phase": "Fuerza y Desnivel",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-06",
+    "week": 6,
+    "phase": "Fuerza y Desnivel",
+    "location": "Subida a Eskibel",
+    "planned": {
+      "type": "medium_run",
+      "description": "Subida constante",
+      "distance_km": 12,
+      "elevation_gain_m": 400,
+      "duration_min": null,
+      "target_hr_zone": "Z2-Z3",
+      "rpe_min": 5,
+      "rpe_max": 7,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-07",
+    "week": 6,
+    "phase": "Fuerza y Desnivel",
+    "location": "Olarizu – Pagogan – Armentia",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga (buen ritmo de D+)",
+      "distance_km": 24,
+      "elevation_gain_m": 1000,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Picos breves Z3 en repechos"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-08",
+    "week": 7,
+    "phase": "Fuerza y Desnivel",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-09",
+    "week": 7,
+    "phase": "Fuerza y Desnivel",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-10",
+    "week": 7,
+    "phase": "Fuerza y Desnivel",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hill_intervals",
+      "description": "Cuestas: 8×2 min",
+      "distance_km": 11,
+      "elevation_gain_m": 450,
+      "duration_min": null,
+      "target_hr_zone": "Z4",
+      "rpe_min": 8,
+      "rpe_max": 8,
+      "terrain_rule": "Subida Z3-Z4; bajada Z1-Z2 técnica"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-11",
+    "week": 7,
+    "phase": "Fuerza y Desnivel",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje llano",
+      "distance_km": 10,
+      "elevation_gain_m": 50,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Conversación fluida"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-12",
+    "week": 7,
+    "phase": "Fuerza y Desnivel",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-13",
+    "week": 7,
+    "phase": "Fuerza y Desnivel",
+    "location": "Gardelegi – Castillo",
+    "planned": {
+      "type": "medium_run",
+      "description": "Tirada media en monte",
+      "distance_km": 14,
+      "elevation_gain_m": 450,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-14",
+    "week": 7,
+    "phase": "Fuerza y Desnivel",
+    "location": "Armentia – Zaldiaran (ida y vuelta)",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga (ida y vuelta con extra de cresta)",
+      "distance_km": 28,
+      "elevation_gain_m": 1200,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Picos breves Z3 en repechos"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-15",
+    "week": 8,
+    "phase": "Fuerza y Desnivel",
+    "location": "Anillo Verde",
+    "planned": {
+      "type": "recovery_run",
+      "description": "Rodaje de recuperación",
+      "distance_km": 6,
+      "elevation_gain_m": 20,
+      "duration_min": null,
+      "target_hr_zone": "Z1",
+      "rpe_min": 2,
+      "rpe_max": 3,
+      "terrain_rule": "Muy cómodo"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-16",
+    "week": 8,
+    "phase": "Fuerza y Desnivel",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-17",
+    "week": 8,
+    "phase": "Fuerza y Desnivel",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hills_run",
+      "description": "Ritmo constante con desnivel",
+      "distance_km": 12,
+      "elevation_gain_m": 500,
+      "duration_min": null,
+      "target_hr_zone": "Z3",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Subida Z3; bajada Z1-Z2 técnica"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-18",
+    "week": 8,
+    "phase": "Fuerza y Desnivel",
+    "location": "Bosque de Armentia + Casa",
+    "planned": {
+      "type": "short_run_strength",
+      "description": "Rodaje + Módulo B (Fuerza Específica)",
+      "distance_km": 9,
+      "elevation_gain_m": 80,
+      "duration_min": 40,
+      "target_hr_zone": "Z2",
+      "rpe_min": 7,
+      "rpe_max": 8,
+      "terrain_rule": "Rodaje Z2; fuerza RPE 7-8"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-19",
+    "week": 8,
+    "phase": "Fuerza y Desnivel",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-20",
+    "week": 8,
+    "phase": "Fuerza y Desnivel",
+    "location": "Subida a Eskibel",
+    "planned": {
+      "type": "medium_run",
+      "description": "Tirada media en monte",
+      "distance_km": 14,
+      "elevation_gain_m": 500,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-21",
+    "week": 8,
+    "phase": "Fuerza y Desnivel",
+    "location": "Armentia – Eskibel – Zaldiaran",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga exigente en desnivel",
+      "distance_km": 30,
+      "elevation_gain_m": 1400,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Vigilar deriva cardíaca >2h"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-22",
+    "week": 9,
+    "phase": "Fuerza y Desnivel (Descarga)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-23",
+    "week": 9,
+    "phase": "Fuerza y Desnivel (Descarga)",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A suave",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 20,
+      "target_hr_zone": "N/A",
+      "rpe_min": 5,
+      "rpe_max": 6,
+      "terrain_rule": "Sin fatiga acumulada"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-24",
+    "week": 9,
+    "phase": "Fuerza y Desnivel (Descarga)",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 8,
+      "elevation_gain_m": 200,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-25",
+    "week": 9,
+    "phase": "Fuerza y Desnivel (Descarga)",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave llano",
+      "distance_km": 8,
+      "elevation_gain_m": 30,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-26",
+    "week": 9,
+    "phase": "Fuerza y Desnivel (Descarga)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-27",
+    "week": 9,
+    "phase": "Fuerza y Desnivel (Descarga)",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 10,
+      "elevation_gain_m": 250,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-02-28",
+    "week": 9,
+    "phase": "Fuerza y Desnivel (Descarga)",
+    "location": "Olarizu – Pagogan",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga descarga",
+      "distance_km": 16,
+      "elevation_gain_m": 500,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-01",
+    "week": 10,
+    "phase": "Fuerza y Desnivel",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-02",
+    "week": 10,
+    "phase": "Fuerza y Desnivel",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-03",
+    "week": 10,
+    "phase": "Fuerza y Desnivel",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hills_run",
+      "description": "3-4 vueltas al cerro",
+      "distance_km": 12,
+      "elevation_gain_m": 500,
+      "duration_min": null,
+      "target_hr_zone": "Z3",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Subida Z3; bajada Z1-Z2 técnica"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-04",
+    "week": 10,
+    "phase": "Fuerza y Desnivel",
+    "location": "Bosque de Armentia + Casa",
+    "planned": {
+      "type": "short_run_strength",
+      "description": "Rodaje + Módulo B (Fuerza Específica)",
+      "distance_km": 10,
+      "elevation_gain_m": 80,
+      "duration_min": 40,
+      "target_hr_zone": "Z2",
+      "rpe_min": 7,
+      "rpe_max": 8,
+      "terrain_rule": "Rodaje Z2; fuerza RPE 7-8"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-05",
+    "week": 10,
+    "phase": "Fuerza y Desnivel",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-06",
+    "week": 10,
+    "phase": "Fuerza y Desnivel",
+    "location": "Armentia – Zaldiaran",
+    "planned": {
+      "type": "medium_run",
+      "description": "Tirada media en monte",
+      "distance_km": 16,
+      "elevation_gain_m": 600,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-07",
+    "week": 10,
+    "phase": "Fuerza y Desnivel",
+    "location": "Armentia – Eskibel – Zaldiaran – Busto",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga con desnivel acumulado",
+      "distance_km": 34,
+      "elevation_gain_m": 1650,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Vigilar deriva cardíaca >2h"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-08",
+    "week": 11,
+    "phase": "Fuerza y Desnivel",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "recovery_run",
+      "description": "Rodaje suave",
+      "distance_km": 7,
+      "elevation_gain_m": 25,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 3,
+      "terrain_rule": "Recuperación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-09",
+    "week": 11,
+    "phase": "Fuerza y Desnivel",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-10",
+    "week": 11,
+    "phase": "Fuerza y Desnivel",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hill_intervals",
+      "description": "Cuestas largas: 5×4 min",
+      "distance_km": 12,
+      "elevation_gain_m": 550,
+      "duration_min": null,
+      "target_hr_zone": "Z4",
+      "rpe_min": 8,
+      "rpe_max": 8,
+      "terrain_rule": "Subida Z3-Z4; bajada Z1-Z2 técnica"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-11",
+    "week": 11,
+    "phase": "Fuerza y Desnivel",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje llano",
+      "distance_km": 10,
+      "elevation_gain_m": 50,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Conversación fluida"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-12",
+    "week": 11,
+    "phase": "Fuerza y Desnivel",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-13",
+    "week": 11,
+    "phase": "Fuerza y Desnivel",
+    "location": "Gardelegi – Pagogan",
+    "planned": {
+      "type": "medium_run",
+      "description": "Tirada media en monte",
+      "distance_km": 15,
+      "elevation_gain_m": 550,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-14",
+    "week": 11,
+    "phase": "Fuerza y Desnivel",
+    "location": "Travesía Olarizu – Zaldiaran – Armentia",
+    "planned": {
+      "type": "long_run",
+      "description": "Travesía larga con desnivel sostenido",
+      "distance_km": 36,
+      "elevation_gain_m": 1800,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Vigilar deriva cardíaca >2h"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-15",
+    "week": 12,
+    "phase": "Específica 40MLK (65K/+4000m) (Descarga)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-16",
+    "week": 12,
+    "phase": "Específica 40MLK (65K/+4000m) (Descarga)",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 20,
+      "target_hr_zone": "N/A",
+      "rpe_min": 5,
+      "rpe_max": 6,
+      "terrain_rule": "Sin fatiga acumulada"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-17",
+    "week": 12,
+    "phase": "Específica 40MLK (65K/+4000m) (Descarga)",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 9,
+      "elevation_gain_m": 250,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-18",
+    "week": 12,
+    "phase": "Específica 40MLK (65K/+4000m) (Descarga)",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave llano",
+      "distance_km": 8,
+      "elevation_gain_m": 40,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-19",
+    "week": 12,
+    "phase": "Específica 40MLK (65K/+4000m) (Descarga)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-20",
+    "week": 12,
+    "phase": "Específica 40MLK (65K/+4000m) (Descarga)",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 10,
+      "elevation_gain_m": 300,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-21",
+    "week": 12,
+    "phase": "Específica 40MLK (65K/+4000m) (Descarga)",
+    "location": "Olarizu – Pagogan",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga descarga",
+      "distance_km": 22,
+      "elevation_gain_m": 900,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-22",
+    "week": 13,
+    "phase": "Específica 40MLK (65K/+4000m)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-23",
+    "week": 13,
+    "phase": "Específica 40MLK (65K/+4000m)",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico; priorizar RPE"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-24",
+    "week": 13,
+    "phase": "Específica 40MLK (65K/+4000m)",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hills_run",
+      "description": "Desnivel sostenido",
+      "distance_km": 12,
+      "elevation_gain_m": 500,
+      "duration_min": null,
+      "target_hr_zone": "Z3",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Subida Z3; bajada Z1-Z2 técnica"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-25",
+    "week": 13,
+    "phase": "Específica 40MLK (65K/+4000m)",
+    "location": "Bosque de Armentia + Casa",
+    "planned": {
+      "type": "short_run_strength",
+      "description": "Rodaje + Módulo B (sin saltos)",
+      "distance_km": 10,
+      "elevation_gain_m": 100,
+      "duration_min": 35,
+      "target_hr_zone": "Z2",
+      "rpe_min": 7,
+      "rpe_max": 8,
+      "terrain_rule": "Rodaje Z2; fuerza sin impacto"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-26",
+    "week": 13,
+    "phase": "Específica 40MLK (65K/+4000m)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-27",
+    "week": 13,
+    "phase": "Específica 40MLK (65K/+4000m)",
+    "location": "Armentia – Zaldiaran",
+    "planned": {
+      "type": "medium_run",
+      "description": "Tirada media en monte (back-to-back día 1)",
+      "distance_km": 22,
+      "elevation_gain_m": 1000,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Simulación material"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-28",
+    "week": 13,
+    "phase": "Específica 40MLK (65K/+4000m)",
+    "location": "Salida Puerto de Vitoria / Okina",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada muy larga (prueba de alimentación y bastones)",
+      "distance_km": 40,
+      "elevation_gain_m": 2000,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Vigilar deriva cardíaca y nutrición"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-29",
+    "week": 14,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 1)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-30",
+    "week": 14,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 1)",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A — Fuerza Corta y Core",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 25,
+      "target_hr_zone": "N/A",
+      "rpe_min": 6,
+      "rpe_max": 7,
+      "terrain_rule": "Sin fallo técnico"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-03-31",
+    "week": 14,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 1)",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hills_run",
+      "description": "Desnivel moderado",
+      "distance_km": 10,
+      "elevation_gain_m": 350,
+      "duration_min": null,
+      "target_hr_zone": "Z2-Z3",
+      "rpe_min": 5,
+      "rpe_max": 7,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-01",
+    "week": 14,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 1)",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje llano",
+      "distance_km": 10,
+      "elevation_gain_m": 50,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Conversación fluida"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-02",
+    "week": 14,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 1)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-03",
+    "week": 14,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 1)",
+    "location": "Armentia – Eskibel – Zaldiaran",
+    "planned": {
+      "type": "back_to_back",
+      "description": "Back-to-back día 1 (simulando fatiga de ultra)",
+      "distance_km": 26,
+      "elevation_gain_m": 1200,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Reservar energía para domingo"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-04",
+    "week": 14,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 1)",
+    "location": "Montes de Vitoria (desde Okina o Armentia)",
+    "planned": {
+      "type": "long_run",
+      "description": "Back-to-back día 2 (tirada pico 65K)",
+      "distance_km": 44,
+      "elevation_gain_m": 2300,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Power hiking en subidas; nutrición"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-05",
+    "week": 15,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 2)",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "recovery_run",
+      "description": "Rodaje muy suave",
+      "distance_km": 6,
+      "elevation_gain_m": 20,
+      "duration_min": null,
+      "target_hr_zone": "Z1",
+      "rpe_min": 2,
+      "rpe_max": 3,
+      "terrain_rule": "Bloquear Z4-Z5 por fatiga"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-06",
+    "week": 15,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 2)",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A (solo core)",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 20,
+      "target_hr_zone": "N/A",
+      "rpe_min": 5,
+      "rpe_max": 6,
+      "terrain_rule": "Sin sobrecarga de piernas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-07",
+    "week": 15,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 2)",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "hills_run",
+      "description": "Desnivel controlado",
+      "distance_km": 12,
+      "elevation_gain_m": 450,
+      "duration_min": null,
+      "target_hr_zone": "Z2-Z3",
+      "rpe_min": 5,
+      "rpe_max": 6,
+      "terrain_rule": "Priorizar RPE en subidas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-08",
+    "week": 15,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 2)",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 10,
+      "elevation_gain_m": 80,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Conversación fluida"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-09",
+    "week": 15,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 2)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-10",
+    "week": 15,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 2)",
+    "location": "Gardelegi",
+    "planned": {
+      "type": "medium_run",
+      "description": "Back-to-back día 1 suave",
+      "distance_km": 18,
+      "elevation_gain_m": 800,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Sin forzar"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-11",
+    "week": 15,
+    "phase": "Específica 40MLK (65K/+4000m) (Pico 2)",
+    "location": "Travesía completa Montes de Vitoria",
+    "planned": {
+      "type": "long_run",
+      "description": "Última tirada muy larga (simulación completa ultra)",
+      "distance_km": 48,
+      "elevation_gain_m": 2600,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Test completo material y nutrición"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-12",
+    "week": 16,
+    "phase": "Específica 40MLK (65K/+4000m) (Asimilación)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-13",
+    "week": 16,
+    "phase": "Específica 40MLK (65K/+4000m) (Asimilación)",
+    "location": "Casa",
+    "planned": {
+      "type": "strength_short",
+      "description": "Módulo A suave",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 20,
+      "target_hr_zone": "N/A",
+      "rpe_min": 5,
+      "rpe_max": 6,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-14",
+    "week": 16,
+    "phase": "Específica 40MLK (65K/+4000m) (Asimilación)",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 10,
+      "elevation_gain_m": 300,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-15",
+    "week": 16,
+    "phase": "Específica 40MLK (65K/+4000m) (Asimilación)",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave llano",
+      "distance_km": 9,
+      "elevation_gain_m": 40,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-16",
+    "week": 16,
+    "phase": "Específica 40MLK (65K/+4000m) (Asimilación)",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-17",
+    "week": 16,
+    "phase": "Específica 40MLK (65K/+4000m) (Asimilación)",
+    "location": "Subida a Eskibel",
+    "planned": {
+      "type": "medium_run",
+      "description": "Rodaje en monte",
+      "distance_km": 12,
+      "elevation_gain_m": 400,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Sensaciones controladas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-18",
+    "week": 16,
+    "phase": "Específica 40MLK (65K/+4000m) (Asimilación)",
+    "location": "Olarizu – Zaldiaran – Armentia",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga de transición",
+      "distance_km": 32,
+      "elevation_gain_m": 1500,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-19",
+    "week": 17,
+    "phase": "Taper",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-20",
+    "week": 17,
+    "phase": "Taper",
+    "location": "Casa",
+    "planned": {
+      "type": "rest_mobility",
+      "description": "Movilidad (15 min) / Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 15,
+      "target_hr_zone": "N/A",
+      "rpe_min": 2,
+      "rpe_max": 3,
+      "terrain_rule": "Descanso"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-21",
+    "week": 17,
+    "phase": "Taper",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje con tramos alegres",
+      "distance_km": 9,
+      "elevation_gain_m": 250,
+      "duration_min": null,
+      "target_hr_zone": "Z2-Z3",
+      "rpe_min": 4,
+      "rpe_max": 6,
+      "terrain_rule": "Sin fatiga acumulada"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-22",
+    "week": 17,
+    "phase": "Taper",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave llano",
+      "distance_km": 8,
+      "elevation_gain_m": 30,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Muy cómodo"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-23",
+    "week": 17,
+    "phase": "Taper",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-24",
+    "week": 17,
+    "phase": "Taper",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 10,
+      "elevation_gain_m": 250,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Piernas frescas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-25",
+    "week": 17,
+    "phase": "Taper",
+    "location": "Olarizu – Pagogan",
+    "planned": {
+      "type": "long_run",
+      "description": "Tirada larga de taper",
+      "distance_km": 22,
+      "elevation_gain_m": 900,
+      "duration_min": null,
+      "target_hr_zone": "Z2",
+      "rpe_min": 3,
+      "rpe_max": 5,
+      "terrain_rule": "Sensaciones frescas"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-26",
+    "week": 18,
+    "phase": "Taper",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-27",
+    "week": 18,
+    "phase": "Taper",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-28",
+    "week": 18,
+    "phase": "Taper",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 8,
+      "elevation_gain_m": 200,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Mantener frescura"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-29",
+    "week": 18,
+    "phase": "Taper",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave llano",
+      "distance_km": 7,
+      "elevation_gain_m": 30,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Mantener frescura"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-04-30",
+    "week": 18,
+    "phase": "Taper",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-05-01",
+    "week": 18,
+    "phase": "Taper",
+    "location": "Cerro de Olarizu",
+    "planned": {
+      "type": "short_run",
+      "description": "Rodaje suave",
+      "distance_km": 8,
+      "elevation_gain_m": 150,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Mantener frescura"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-05-02",
+    "week": 18,
+    "phase": "Taper",
+    "location": "Bosque de Armentia",
+    "planned": {
+      "type": "medium_run",
+      "description": "Rodaje suave, sensaciones frescas",
+      "distance_km": 14,
+      "elevation_gain_m": 450,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Asimilación"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-05-03",
+    "week": 19,
+    "phase": "Semana de Carrera",
+    "location": "Casa",
+    "planned": {
+      "type": "rest_mobility",
+      "description": "Descanso y movilidad suave",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 15,
+      "target_hr_zone": "N/A",
+      "rpe_min": 2,
+      "rpe_max": 3,
+      "terrain_rule": "Descanso"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-05-04",
+    "week": 19,
+    "phase": "Semana de Carrera",
+    "location": "N/A",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "N/A"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-05-05",
+    "week": 19,
+    "phase": "Semana de Carrera",
+    "location": "Humedales de Salburua (Ataria)",
+    "planned": {
+      "type": "activation_run",
+      "description": "6 km muy suaves + 4 rectas progresivas de 100 m",
+      "distance_km": 6,
+      "elevation_gain_m": 30,
+      "duration_min": null,
+      "target_hr_zone": "Z1-Z2 (rectas Z4)",
+      "rpe_min": 2,
+      "rpe_max": 4,
+      "terrain_rule": "Activación sin fatiga"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-05-06",
+    "week": 19,
+    "phase": "Semana de Carrera",
+    "location": "Anillo Verde",
+    "planned": {
+      "type": "activation_run",
+      "description": "4 km trote de activación",
+      "distance_km": 4,
+      "elevation_gain_m": 20,
+      "duration_min": null,
+      "target_hr_zone": "Z1",
+      "rpe_min": 2,
+      "rpe_max": 3,
+      "terrain_rule": "Muy suave"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-05-07",
+    "week": 19,
+    "phase": "Semana de Carrera",
+    "location": "Casa",
+    "planned": {
+      "type": "rest",
+      "description": "Descanso total, hidratación, carga de hidratos y material obligatorio",
+      "distance_km": 0,
+      "elevation_gain_m": 0,
+      "duration_min": 0,
+      "target_hr_zone": "N/A",
+      "rpe_min": 0,
+      "rpe_max": 0,
+      "terrain_rule": "Preparación carrera"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  },
+  {
+    "date": "2027-05-08",
+    "week": 19,
+    "phase": "Semana de Carrera",
+    "location": "Azpeitia",
+    "planned": {
+      "type": "race",
+      "description": "¡Día de carrera! Domusa Teknik 40MLK (65 km / +4.000 m)",
+      "distance_km": 65,
+      "elevation_gain_m": 4000,
+      "duration_min": null,
+      "target_hr_zone": "Z2 (picos Z3)",
+      "rpe_min": 7,
+      "rpe_max": 9,
+      "terrain_rule": "Gestión conservadora inicio, power hiking en subidas fuertes, nutrición constante"
+    },
+    "manual_log": {
+      "completed": false,
+      "status": "pendiente",
+      "actual_distance_km": null,
+      "actual_elevation_gain_m": null,
+      "actual_duration": null,
+      "rpe": null,
+      "notes": ""
+    }
+  }
+]
